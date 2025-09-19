@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">multicounter</string>
+    <string name="resetAllBtnText">RESET ALL</string>
+    <string name="resetBtnText">RESET</string>
+    <string name="counterText">0</string>
+    <string name="addBtnText">+1</string>
+
+</resources>

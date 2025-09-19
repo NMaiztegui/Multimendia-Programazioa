@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/resetBtn"
+        android:layout_width="136dp"
+        android:layout_height="43dp"
+        android:layout_marginStart="56dp"
+        android:backgroundTint="#D71877"
+        android:text="RESET ALL"
+        app:iconTint="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="@+id/allCountTxt"
+        app:layout_constraintEnd_toStartOf="@+id/allCountTxt"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/allCountTxt"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <TextView
+        android:id="@+id/allCountTxt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="444dp"
+        android:fontFamily="sans-serif-black"
+        android:text="0"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/resetBtn"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/counterText1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="72dp"
+        android:fontFamily="sans-serif-black"
+        android:text="0"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toStartOf="@+id/resteBtn1"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/counterBtn1"
+        app:layout_constraintTop_toBottomOf="@+id/allCountTxt" />
+
+    <Button
+        android:id="@+id/counterBtn2"
+        android:layout_width="68dp"
+        android:layout_height="41dp"
+        android:layout_marginTop="172dp"
+        android:backgroundTint="#66B7F0"
+        android:text="+1"
+        app:layout_constraintEnd_toStartOf="@+id/counterText2"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/resteBtn1"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/resetBtn2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="56dp"
+        android:backgroundTint="#EF9C19"
+        android:text="RESET"
+        app:layout_constraintBottom_toBottomOf="@+id/counterText2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/counterText2"
+        app:layout_constraintTop_toTopOf="@+id/counterText2"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <Button
+        android:id="@+id/counterBtn3"
+        android:layout_width="68dp"
+        android:layout_height="41dp"
+        android:layout_marginStart="60dp"
+        android:backgroundTint="#66B7F0"
+        android:text="+1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/counterText3"
+        app:layout_constraintHorizontal_bias="0.41"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/counterBtn1"
+        app:layout_constraintVertical_bias="0.111" />
+
+    <Button
+        android:id="@+id/resetBtn4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="60dp"
+        android:backgroundTint="#EF9C19"
+        android:text="RESET"
+        app:layout_constraintBottom_toBottomOf="@+id/counterText4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/counterText4"
+        app:layout_constraintTop_toTopOf="@+id/counterText4"
+        app:layout_constraintVertical_bias="0.437" />
+
+    <TextView
+        android:id="@+id/counterText4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="0"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toStartOf="@+id/resetBtn4"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/counterBtn4"
+        tools:layout_editor_absoluteY="298dp" />
+
+    <Button
+        android:id="@+id/resetBtn3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#EF9C19"
+        android:text="RESET"
+        app:layout_constraintBottom_toBottomOf="@+id/counterText3"
+        app:layout_constraintEnd_toStartOf="@+id/counterBtn4"
+        app:layout_constraintHorizontal_bias="0.2"
+        app:layout_constraintStart_toEndOf="@+id/counterText3"
+        app:layout_constraintTop_toTopOf="@+id/counterText3"
+        app:layout_constraintVertical_bias="0.8" />
+
+    <TextView
+        android:id="@+id/counterText3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="0"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toStartOf="@+id/resetBtn3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/counterBtn3"
+        tools:layout_editor_absoluteY="307dp" />
+
+    <Button
+        android:id="@+id/counterBtn4"
+        android:layout_width="68dp"
+        android:layout_height="41dp"
+        android:layout_marginBottom="68dp"
+        android:backgroundTint="#66B7F0"
+        android:text="+1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/counterText4"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/resetBtn3" />
+
+    <Button
+        android:id="@+id/counterBtn1"
+        android:layout_width="68dp"
+        android:layout_height="41dp"
+        android:layout_marginStart="68dp"
+        android:backgroundTint="#66B7F0"
+        android:text="+1"
+        app:layout_constraintBottom_toTopOf="@+id/counterBtn3"
+        app:layout_constraintEnd_toStartOf="@+id/counterText1"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/resetBtn"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <TextView
+        android:id="@+id/counterText2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="0"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toStartOf="@+id/resetBtn2"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/counterBtn2"
+        tools:layout_editor_absoluteY="184dp" />
+
+    <Button
+        android:id="@+id/resteBtn1"
+        android:layout_width="96dp"
+        android:layout_height="42dp"
+        android:backgroundTint="#EF9C19"
+        android:text="RESET"
+        app:layout_constraintBottom_toBottomOf="@+id/counterText1"
+        app:layout_constraintEnd_toStartOf="@+id/counterBtn2"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/counterText1"
+        app:layout_constraintTop_toTopOf="@+id/counterText1"
+        app:layout_constraintVertical_bias="1.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">secondActivitie</string>
+    <string name="btnSend">SEND</string>
+    <string name="completeTextField">Write your message</string>
+    <string name="mssRecived">Message Recived</string>
+
+
+
+</resources>
