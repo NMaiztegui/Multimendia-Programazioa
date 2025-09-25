@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">implicit</string>
+    <string name="btnOpneWeb">OPEN WEBSITE</string>
+    <string name="btnOpneLocation">OPEN LOCATION</string>
+    <string name="btnShareTxt">SHARE THIS TEXT</string>
+    <string name="url">https://</string>
+    <string name="location">location</string>
+    <string name="shareText">Share your ideas</string>
+
+</resources>
