@@ -24,10 +24,13 @@ public class MortgageSimulator {
         void whenErrorCapitalBelowMin(double minimunCapital);
         //Llamado cuando el plazo introducido es inferior al mínimo permitido.
         void whenErrorDeadlineBelowMin(int minimunDeadline);
+        void onCalculatingStart();
+        void onCalculatingEnd();
     }
 
     //metodo principal que calcula la hipoteca
     public void calculate(Request request, Callback callback) {
+        callback.onCalculatingStart();
         double interest = 0;
         double minimunCapital = 0;
         int minimunDeadline= 0;
@@ -52,6 +55,7 @@ public class MortgageSimulator {
         if(!error) {
             callback.whenPaymentIsCalculated(request.capital * interest / 12 / (1 - Math.pow(1 + (interest / 12), -request.deadline* 12)));
         }
+        callback.onCalculatingEnd();
 
     }
 }

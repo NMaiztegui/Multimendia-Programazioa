@@ -31,6 +31,8 @@ public class MyMortgageViewModel extends AndroidViewModel {
     MutableLiveData<Double> payment = new MutableLiveData<>();
     MutableLiveData<Double> errorCapital = new MutableLiveData<>();
     MutableLiveData<Integer> errorDeadline = new MutableLiveData<>();
+    MutableLiveData<Boolean> calculating= new MutableLiveData<>();
+
 
     // es el constructor del ViewModel.
     public MyMortgageViewModel(@NonNull Application application) {
@@ -50,6 +52,7 @@ public class MyMortgageViewModel extends AndroidViewModel {
             @Override
             public void run() {
                 simulator.calculate(request , new MortgageSimulator.Callback() {
+
                     @Override
                     public void whenPaymentIsCalculated(double resultingPayment) {
                         // Se limpian los posibles errores previos.
@@ -67,6 +70,15 @@ public class MyMortgageViewModel extends AndroidViewModel {
                     @Override
                     public void whenErrorDeadlineBelowMin(int minimunDeadline) {
                         errorDeadline.postValue(minimunDeadline);
+                    }
+                    @Override
+                    public void onCalculatingStart() {
+                        calculating.postValue(true);
+                    }
+
+                    @Override
+                    public void onCalculatingEnd() {
+                        calculating.postValue(false);
                     }
                 });
             }

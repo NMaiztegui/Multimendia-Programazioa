@@ -53,20 +53,29 @@ public class MyMortageFragment extends Fragment {
         // Cuando el usuario presiona "Calcular":
         // 1. Lee los datos introducidos (capital y plazo)
         // 2. Los convierte a número
-        // 3. Llama al método calculate() del ViewModel
+        // 3. Llama al método calculate() del ViewModel si no ha habido errores de conversión.
         binding.calculate.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
+                boolean error = false;
+                double capital = 0;
+                int deadline= 0;
                 try {
-                    double capital = Double.parseDouble(binding.capital.getText().toString());
-                    int deadline = Integer.parseInt(binding.deadline.getText().toString());
-
-                    // Solicita el cálculo al ViewModel.
-                    myMortgageViewModel.calculate(capital, deadline);
-                } catch (NumberFormatException e) {
-                    // Si el usuario no introdujo números válidos, se muestra un error simple.
-                    binding.payment.setText("Invalid input");
+                    capital = Double.parseDouble(binding.capital.getText().toString());
+                } catch (Exception e){
+                    binding.capital.setError("Introduce a number");
+                    error = true;
                 }
+                try {
+                    deadline = Integer.parseInt(binding.deadline.getText().toString());
+                } catch (Exception e){
+                    binding.deadline.setError("Introduce a number");
+                    error = true;
+                }
+                if (!error) {
+                    myMortgageViewModel.calculate(capital, deadline);
+                }
+
             }
         });
 
@@ -108,6 +117,18 @@ public class MyMortageFragment extends Fragment {
                     binding.deadline.setError("The deadline cannot be less than " + minimumDeadline + " years");
                 } else {
                     binding.deadline.setError(null);
+                }
+            }
+        });
+        myMortgageViewModel.calculating.observe(getViewLifecycleOwner(), new Observer<Boolean>() {
+            @Override
+            public void onChanged(Boolean calculating) {
+                if (calculating) {
+                    binding.calculating.setVisibility(View.VISIBLE);
+                    binding.payment.setVisibility(View.GONE);
+                } else {
+                    binding.calculating.setVisibility(View.GONE);
+                    binding.payment.setVisibility(View.VISIBLE);
                 }
             }
         });
