@@ -28,4 +28,11 @@
         android:name="eus.naroamaiztegui.fragments.HomeFragment"
         android:label="fragment_home"
         tools:layout="@layout/fragment_home" />
+    <action
+        android:id="@+id/action_home_to_details"
+
+    app:enterAnim="@anim/slide_in_right"
+        app:popEnterAnim="@anim/slide_in_left"
+    app:exitAnim="@anim/slide_out_left"
+    app:popExitAnim="@anim/slide_out_right" />
 </navigation>
