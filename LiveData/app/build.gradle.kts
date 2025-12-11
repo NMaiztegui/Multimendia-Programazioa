@@ -29,10 +29,22 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+    buildFeatures {
+        viewBinding = true
+    }
 }
 
 dependencies {
-
+    //viewmodel and livedata
+    implementation("androidx.lifecycle:lifecycle-viewmodel:2.9.4")
+    implementation("androidx.lifecycle:lifecycle-livedata:2.9.4")
+    //navigation
+    implementation ("androidx.navigation:navigation-fragment:2.9.5")
+    implementation ("androidx.navigation:navigation-ui:2.9.5")
+    //glide
+    implementation ("com.github.bumptech.glide:glide:5.0.5")
+    implementation(libs.lifecycle.viewmodel)
+    annotationProcessor ("com.github.bumptech.glide:compiler:5.0.5")
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)

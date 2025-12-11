@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/itunesFragment">
+
+    <fragment
+        android:id="@+id/navHostFragment"
+        android:name="eus.naroamaiztegui.retrofit.NavHostFragment"
+        android:label="fragment_nav_host"
+        tools:layout="@layout/fragment_nav_host" >
+        <action
+            android:id="@+id/action_navHostFragment_to_itunesFragment"
+            app:destination="@id/itunesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/itunesFragment"
+        android:name="eus.naroamaiztegui.retrofit.ItunesFragment"
+        android:label="fragment_itunes"
+        tools:layout="@layout/fragment_itunes" />
+</navigation>

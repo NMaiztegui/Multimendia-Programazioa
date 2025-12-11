@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/reciclerFragment">
+
+    <fragment
+        android:id="@+id/reciclerFragment"
+        android:name="eus.naroamaiztegui.reciclerview.reciclerFragment"
+        android:label="fragment_recicler"
+        tools:layout="@layout/fragment_recicler" >
+        <action
+            android:id="@+id/action_reciclerFragment_to_newElementFragment"
+            app:destination="@id/newElementFragment" />
+        <action
+            android:id="@+id/action_reciclerFragment_to_dataFragment"
+            app:destination="@id/dataFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/dataFragment"
+        android:name="eus.naroamaiztegui.reciclerview.dataFragment"
+        android:label="fragment_data"
+        tools:layout="@layout/fragment_data" />
+    <fragment
+        android:id="@+id/newElementFragment"
+        android:name="eus.naroamaiztegui.reciclerview.newElementFragment"
+        android:label="fragment_new_element"
+        tools:layout="@layout/fragment_new_element" />
+</navigation>
